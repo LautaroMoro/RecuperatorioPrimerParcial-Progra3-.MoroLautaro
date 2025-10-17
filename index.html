@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>ABM Personas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>ABM de Personas</h1>
+
+    <table id="tabla">
+    <thead>
+        <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Apellido</th>
+        <th>Tipo</th>
+        <th>Documento</th>
+        <th>Fecha Nac.</th>
+        <th>Modificar</th>
+        <th>Eliminar</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+    </table>
+
+    <button id="btnAgregar">Agregar Persona</button>
+
+    <div id="formulario" style="display:none;">
+        <h2 id="tituloForm">Alta</h2>
+        <input id="nombre" placeholder="Nombre">
+        <input id="apellido" placeholder="Apellido">
+        <select id="tipo">
+            <option value="ciudadano">Ciudadano</option>
+            <option value="extranjero">Extranjero</option>
+        </select>
+        <input id="fechaNacimiento" type="number" placeholder="Fecha (AAAAMMDD)">
+        <input id="documento" placeholder="Documento">
+        <button id="aceptar">Aceptar</button>
+        <button id="cancelar">Cancelar</button>
+    </div>
+
+    <div id="spinner" style="display:none;">Cargando...</div>
+
+    <script src="main.js"></script>
+</body>
+</html>
